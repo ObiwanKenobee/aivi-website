@@ -155,7 +155,7 @@ The project requires no frontend frameworks, package managers, or build tools.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/atlas-intelligent-value-infrastructure.git
+git clone https://github.com/ObiwanKenobee/atlas-intelligent-value-infrastructure.git
 ```
 
 Navigate into the project:
